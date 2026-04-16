@@ -1,0 +1,16 @@
+set_property SRC_FILE_INFO {cfile:C:/GRAD/DigitalCom/IS-WIN_Research/TCP_OFDM/TCP_OFDM.srcs/constrs_1/imports/Downloads/Arty-A7-100-Master.xdc rfile:../../../TCP_OFDM.srcs/constrs_1/imports/Downloads/Arty-A7-100-Master.xdc id:1} [current_design]
+set_property SRC_FILE_INFO {cfile:C:/GRAD/DigitalCom/IS-WIN_Research/TCP_OFDM/TCP_OFDM.srcs/constrs_1/new/eth_ref_clk.xdc rfile:../../../TCP_OFDM.srcs/constrs_1/new/eth_ref_clk.xdc id:2} [current_design]
+set_property src_info {type:XDC file:1 line:7 export:INPUT save:INPUT read:READ} [current_design]
+set_property -dict { PACKAGE_PIN E3    IOSTANDARD LVCMOS33 } [get_ports { CLK100MHZ }]; #IO_L12P_T1_MRCC_35 Sch=gclk[100]
+set_property src_info {type:XDC file:1 line:31 export:INPUT save:INPUT read:READ} [current_design]
+set_property -dict { PACKAGE_PIN H5    IOSTANDARD LVCMOS33 } [get_ports { led_0[0] }]; #IO_L24N_T3_35 Sch=led[4]
+set_property src_info {type:XDC file:1 line:32 export:INPUT save:INPUT read:READ} [current_design]
+set_property -dict { PACKAGE_PIN J5    IOSTANDARD LVCMOS33 } [get_ports { led_0[1] }]; #IO_25_35 Sch=led[5]
+set_property src_info {type:XDC file:1 line:33 export:INPUT save:INPUT read:READ} [current_design]
+set_property -dict { PACKAGE_PIN T9    IOSTANDARD LVCMOS33 } [get_ports { led_0[2] }]; #IO_L24P_T3_A01_D17_14 Sch=led[6]
+set_property src_info {type:XDC file:1 line:34 export:INPUT save:INPUT read:READ} [current_design]
+set_property -dict { PACKAGE_PIN T10   IOSTANDARD LVCMOS33 } [get_ports { led_0[3] }]; #IO_L24N_T3_A00_D16_14 Sch=led[7]
+set_property src_info {type:XDC file:1 line:178 export:INPUT save:INPUT read:READ} [current_design]
+set_property -dict { PACKAGE_PIN C2    IOSTANDARD LVCMOS33 } [get_ports { ck_rst }]; #IO_L16P_T2_35 Sch=ck_rst
+set_property src_info {type:XDC file:2 line:1 export:INPUT save:INPUT read:READ} [current_design]
+set_property -dict { PACKAGE_PIN G18    IOSTANDARD LVCMOS33 } [get_ports { eth_ref_clk }]; #         Sch=eth_ref_clk

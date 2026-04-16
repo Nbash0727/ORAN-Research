@@ -1,0 +1,2 @@
+xfft_0.vhd,vhdl,xil_defaultlib,../../../../TCP_OFDM.gen/sources_1/ip/xfft_0/sim/xfft_0.vhd,incdir="../../../../../../../../Xilinx/2025.1/Vivado/data/rsb/busdef"
+glbl.v,Verilog,xil_defaultlib,glbl.v

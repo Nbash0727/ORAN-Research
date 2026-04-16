@@ -1,0 +1,24 @@
+#-----------------------------------------------------------
+# Vivado v2025.1 (64-bit)
+# SW Build 6140274 on Thu May 22 00:12:29 MDT 2025
+# IP Build 6138677 on Thu May 22 03:10:11 MDT 2025
+# SharedData Build 6139179 on Tue May 20 17:58:58 MDT 2025
+# Start of session at: Tue Apr 14 22:51:36 2026
+# Process ID         : 9944
+# Current directory  : C:/GRAD/DigitalCom/IS-WIN_Research/TCP_OFDM/TCP_OFDM.runs/impl_1
+# Command line       : vivado.exe -log Microblaze_Echo_Server_wrapper.vdi -applog -product Vivado -messageDb vivado.pb -mode batch -source Microblaze_Echo_Server_wrapper.tcl -notrace
+# Log file           : C:/GRAD/DigitalCom/IS-WIN_Research/TCP_OFDM/TCP_OFDM.runs/impl_1/Microblaze_Echo_Server_wrapper.vdi
+# Journal file       : C:/GRAD/DigitalCom/IS-WIN_Research/TCP_OFDM/TCP_OFDM.runs/impl_1\vivado.jou
+# Running On         : NatMadyTron
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 26200
+# Processor Detail   : Intel(R) Core(TM) i7-14700
+# CPU Frequency      : 2112 MHz
+# CPU Physical cores : 20
+# CPU Logical cores  : 28
+# Host memory        : 33992 MB
+# Swap memory        : 17179 MB
+# Total Virtual      : 51172 MB
+# Available Virtual  : 18267 MB
+#-----------------------------------------------------------
+source Microblaze_Echo_Server_wrapper.tcl -notrace

@@ -1,0 +1,4 @@
+domain_path: C:\GRAD\DigitalCom\OFDM_Vitis\platform_ofdm\export\platform_ofdm\sw\standalone_microblaze_0
+app_src_dir: /tools/Xilinx/2025.1/Vitis/data/embeddedsw/lib/sw_apps/lwip_tcp_perf_server
+template: lwip_tcp_perf_server
+lang: c

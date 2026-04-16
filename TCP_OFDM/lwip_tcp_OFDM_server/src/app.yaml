@@ -1,0 +1,4 @@
+domain_path: /home/drew/Documents/IS-WIN_Research/Milestone3/TCP_OFDM/Microblaze_OFDM_4Ant/export/Microblaze_OFDM_4Ant/sw/standalone_microblaze_0
+app_src_dir: /tools/Xilinx/2025.1/Vitis/data/embeddedsw/lib/sw_apps/lwip_tcp_perf_server
+template: lwip_tcp_perf_server
+lang: c

@@ -1,0 +1,17 @@
+{
+  "name": "lwip_tcp_OFDM_server",
+  "type": "HOST",
+  "platform": "Microblaze_OFDM_4Ant",
+  "domain": "standalone_microblaze_0",
+  "cpuInstance": "microblaze_0",
+  "cpuType": "microblaze",
+  "os": "standalone",
+  "configuration": {
+    "componentType": "HOST",
+    "hostToolchainConfigurations": []
+  },
+  "domainRealName": "standalone_microblaze_0",
+  "useSysrootToolchain": false,
+  "applicationFlow": "EMBEDDED",
+  "template": "empty_application"
+}
